@@ -1,4 +1,4 @@
-**Introduction**
+# **Introduction for the android car x86 project**
 
 To setup the android car x86 project , you can follow these steps.
 
@@ -20,7 +20,7 @@ To setup the android car x86 project , you can follow these steps.
    - make -jx iso_img
 
 
-**Image**
+# **Image**
 
 Here you can get the built iso image.  Install it by http://www.android-x86.org/getsourcecode .
 

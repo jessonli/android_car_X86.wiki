@@ -1,7 +1,8 @@
 # **Introduction for the android car x86 project**
+The android car x86 can produce an image which works on PC / Virtual box . Then you can test/debug your APPs which are developed for Auto project without an real HeadUnit. Indeed ,the auto app which is installed on phone from Google Play can also simulate it. But some features are not available, such as the bluetooth a2dp sink, HFP client ,AVRCP CT ,etc. Becasue these features need  car role in profile/protocol. 
 
-To setup the android car x86 project , you can follow these steps.
-
+## Get Code
+ 
 1. Get the android x86 project (based on the branch 'oreo-x86') from  http://www.android-x86.org/getsourcecode .
 
 2. Get the aosp (based on the 8.1.0_r48) code from Google. If you have one, please ignore it. Otherwise you have to do this due to the missing of car packages in the x86 project. 
@@ -20,7 +21,7 @@ To setup the android car x86 project , you can follow these steps.
    - make -jx iso_img
 
 
-# **Image**
+##  **Image**
 
 Here you can get the built iso image.  Install it by http://www.android-x86.org/getsourcecode .
 
